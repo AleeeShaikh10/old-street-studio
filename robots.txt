@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /aurelle/
+Disallow: /stillwater/
+Disallow: /verdant/
+Disallow: /halo-iv/
+Disallow: /lumen/
+Disallow: /float-house/
+Disallow: /willow/
+Disallow: /peak-cryo/
+
+Sitemap: https://oldstreetstudio.com/sitemap.xml

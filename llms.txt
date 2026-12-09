@@ -1,0 +1,12 @@
+# Old Street Studio
+
+> Old Street Studio is a small web design studio for newly opened local businesses: medspas, wellness studios, Pilates studios, IV lounges and clinics. We design the site, build in online booking, write the copy and set up the Google listing before opening day.
+
+## Pages
+- [Services](https://oldstreetstudio.com/services.html): design, booking, copy, search and monthly care
+- [Our work](https://oldstreetstudio.com/work.html): eight sample websites for medspas, studios, clinics and lounges
+- [Process](https://oldstreetstudio.com/process.html): from first call to opening day
+- [Pricing](https://oldstreetstudio.com/pricing.html): what each package costs
+- [Team](https://oldstreetstudio.com/team.html): who builds your site
+- [FAQ](https://oldstreetstudio.com/faq.html): timing, pricing, hosting and support
+- [Contact](https://oldstreetstudio.com/contact.html): book a call
