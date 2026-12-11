@@ -40,13 +40,13 @@ N = [
 li = lambda xs: ''.join(f'<li>{x}</li>' for x in xs)
 for n in N:
     t = base
-    url = f"https://oldstreetstudio.com/{n['slug']}.html"
+    url = f"https://oldstreetstudio.com/{n['slug']}"
     t = t.replace('Website design for new businesses | Old Street Studio', n['title'])
     t = t.replace('A custom homepage and four inner pages, drawn in your brand and checked on phone and desktop.', n['desc'])
-    t = t.replace('https://oldstreetstudio.com/design.html', url)
+    t = t.replace('https://oldstreetstudio.com/design', url)
     t = t.replace('"name":"Design","item"', f'"name":"{n["name"]} websites","item"')
     t = t.replace('Design service page for Old Street Studio: what is included, how it works and answers to common questions.', n['desc'])
-    t = t.replace('<a class="ul" href="services.html">Services</a> / Design', f'<a class="ul" href="services.html">Services</a> / {n["name"]} websites')
+    t = t.replace('<a class="ul" href="services">Services</a> / Design', f'<a class="ul" href="services">Services</a> / {n["name"]} websites')
     t = t.replace('<span>Design.</span>', f'<span>{n["h1"]}</span>')
     t = t.replace('A custom homepage and four inner pages, drawn for your business and built for phones first.', n['lead'])
     t = t.replace('Design that looks like your brand on day one.', n['h2'])
@@ -57,7 +57,7 @@ for n in N:
     ld = [{"@context":"https://schema.org","@type":"Service","name":f"Website design for new {n['name'].lower()}s","serviceType":"Web design","provider":{"@type":"ProfessionalService","name":"Old Street Studio","url":"https://oldstreetstudio.com/"},"areaServed":"United States","description":n['desc'],"url":url},
           {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in n['qa']]}]
     t = t.replace('</head>', ''.join('<script type="application/ld+json">'+json.dumps(x,ensure_ascii=False)+'</script>' for x in ld)+'</head>', 1)
-    sample = f'<section class="sec"><div class="wrap"><h2 class="bd2 hh">See a sample.</h2><p style="font-size:22px;max-width:640px;margin-bottom:24px">We built a sample site for a {n["name"].lower()} so you can click through it.</p><a class="btn" href="{n["demo"]}/index.html">Open the {n["demoname"]} website</a></div></section>'
+    sample = f'<section class="sec"><div class="wrap"><h2 class="bd2 hh">See a sample.</h2><p style="font-size:22px;max-width:640px;margin-bottom:24px">We built a sample site for a {n["name"].lower()} so you can click through it.</p><a class="btn" href="/{n["demo"]}">Open the {n["demoname"]} website</a></div></section>'
     t = t.replace('<section class="c-ink sec">', sample+'<section class="c-ink sec">', 1)
     (root/f"{n['slug']}.html").write_text(t)
     print('wrote', n['slug'])
