@@ -3,17 +3,17 @@
 > Old Street Studio is a small web design studio for newly opened local businesses: medspas, wellness studios, Pilates studios, IV lounges and clinics. We design the site, build in online booking, write the copy and set up the Google listing before opening day.
 
 ## Pages
-- [Services](https://oldstreetstudio.com/services.html): design, booking, copy, search and monthly care
-- [Our work](https://oldstreetstudio.com/work.html): eight sample websites for medspas, studios, clinics and lounges
-- [Process](https://oldstreetstudio.com/process.html): from first call to opening day
-- [Pricing](https://oldstreetstudio.com/pricing.html): what each package costs
-- [Team](https://oldstreetstudio.com/team.html): who builds your site
-- [FAQ](https://oldstreetstudio.com/faq.html): timing, pricing, hosting and support
-- [Contact](https://oldstreetstudio.com/contact.html): book a call
-- [Medspa websites](https://oldstreetstudio.com/medspa-website-design.html)
-- [IV lounge websites](https://oldstreetstudio.com/iv-lounge-website-design.html)
-- [Pilates studio websites](https://oldstreetstudio.com/pilates-studio-website-design.html)
-- [Wellness studio websites](https://oldstreetstudio.com/wellness-studio-website-design.html)
-- [Local SEO](https://oldstreetstudio.com/local-seo.html): $750 a month
-- [Social media](https://oldstreetstudio.com/social-media.html): $850 a month
-- [Paid ads](https://oldstreetstudio.com/paid-ads.html): $650 a month plus ad spend
+- [Services](https://oldstreetstudio.com/services): design, booking, copy, search and monthly care
+- [Our work](https://oldstreetstudio.com/work): eight sample websites for medspas, studios, clinics and lounges
+- [Process](https://oldstreetstudio.com/process): from first call to opening day
+- [Pricing](https://oldstreetstudio.com/pricing): what each package costs
+- [Team](https://oldstreetstudio.com/team): who builds your site
+- [FAQ](https://oldstreetstudio.com/faq): timing, pricing, hosting and support
+- [Contact](https://oldstreetstudio.com/contact): book a call
+- [Medspa websites](https://oldstreetstudio.com/medspa-website-design)
+- [IV lounge websites](https://oldstreetstudio.com/iv-lounge-website-design)
+- [Pilates studio websites](https://oldstreetstudio.com/pilates-studio-website-design)
+- [Wellness studio websites](https://oldstreetstudio.com/wellness-studio-website-design)
+- [Local SEO](https://oldstreetstudio.com/local-seo): $750 a month
+- [Social media](https://oldstreetstudio.com/social-media): $850 a month
+- [Paid ads](https://oldstreetstudio.com/paid-ads): $650 a month plus ad spend

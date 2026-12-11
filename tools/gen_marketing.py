@@ -34,13 +34,13 @@ S = [
 ]
 for n in S:
     t = base
-    url = f"https://oldstreetstudio.com/{n['slug']}.html"
+    url = f"https://oldstreetstudio.com/{n['slug']}"
     t = t.replace('Website design for new businesses | Old Street Studio', n['title'])
     t = t.replace('A custom homepage and four inner pages, drawn in your brand and checked on phone and desktop.', n['desc'])
-    t = t.replace('https://oldstreetstudio.com/design.html', url)
+    t = t.replace('https://oldstreetstudio.com/design', url)
     t = t.replace('"name":"Design","item"', f'"name":"{n["crumb"]}","item"')
     t = t.replace('Design service page for Old Street Studio: what is included, how it works and answers to common questions.', n['desc'])
-    t = t.replace('<a class="ul" href="services.html">Services</a> / Design', f'<a class="ul" href="services.html">Services</a> / {n["crumb"]}')
+    t = t.replace('<a class="ul" href="services">Services</a> / Design', f'<a class="ul" href="services">Services</a> / {n["crumb"]}')
     t = t.replace('<span>Design.</span>', f'<span>{n["h1"]}</span>')
     t = t.replace('A custom homepage and four inner pages, drawn for your business and built for phones first.', n['lead'])
     t = t.replace('Design that looks like your brand on day one.', n['h2'])
@@ -50,7 +50,7 @@ for n in S:
     t = t.replace('A site that new clients trust before they walk in.', n['out'])
     qa = ''.join(f'<div class="rv"><h3 class="bd2">{q}</h3><p>{a}</p></div>' for q,a in n['qa'])
     t = re.sub(r'(<div class="qa">).*?(</div></div></section><style>)', lambda m: m.group(1)+qa+m.group(2), t, count=1, flags=re.S)
-    price = f'<section class="sec"><div class="wrap"><h2 class="bd2 hh">${n["price"]} a month.</h2><p style="font-size:22px;max-width:640px">Cancel any month. See every package on the <a class="ul" href="pricing.html">pricing page</a>.</p></div></section>'
+    price = f'<section class="sec"><div class="wrap"><h2 class="bd2 hh">${n["price"]} a month.</h2><p style="font-size:22px;max-width:640px">Cancel any month. See every package on the <a class="ul" href="pricing">pricing page</a>.</p></div></section>'
     t = t.replace('<section class="c-ink sec">', price+'<section class="c-ink sec">', 1)
     ld = [{"@context":"https://schema.org","@type":"Service","name":n['crumb'],"serviceType":n['crumb'],"provider":{"@type":"ProfessionalService","name":"Old Street Studio","url":"https://oldstreetstudio.com/"},"areaServed":"United States","description":n['desc'],"url":url,"offers":{"@type":"Offer","price":str(n['price']),"priceCurrency":"USD"}},
           {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in n['qa']]}]

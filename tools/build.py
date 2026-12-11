@@ -7,9 +7,9 @@ root = pathlib.Path(__file__).resolve().parent.parent
 header = (root/'tools/partials/header.html').read_text().strip()
 footer = (root/'tools/partials/footer.html').read_text().strip()
 # page -> nav link that carries aria-current
-active = {'services':'services.html','design':'services.html','booking':'services.html','words':'services.html',
-          'search':'services.html','local-seo':'services.html','social-media':'services.html','paid-ads':'services.html','medspa-website-design':'services.html','iv-lounge-website-design':'services.html','pilates-studio-website-design':'services.html','wellness-studio-website-design':'services.html','care':'services.html','work':'work.html','process':'process.html',
-          'pricing':'pricing.html','team':'team.html','faq':'faq.html'}
+active = {'services':'services','design':'services','booking':'services','words':'services',
+          'search':'services','local-seo':'services','social-media':'services','paid-ads':'services','medspa-website-design':'services','iv-lounge-website-design':'services','pilates-studio-website-design':'services','wellness-studio-website-design':'services','care':'services','work':'work','process':'process',
+          'pricing':'pricing','team':'team','faq':'faq'}
 HDR = re.compile(r'<!--HEADER-->.*?<!--/HEADER-->|<nav class="nav".*?</nav>(?:\s*<script>\(function\(\)\{var n=document\.querySelector\(\'\.nav\'\).*?</script>)?', re.S)
 FTR = re.compile(r'<!--FOOTER-->.*?<!--/FOOTER-->|<footer.*?</footer>', re.S)
 OLD_MOBILE = '@media(max-width:760px){.nav .r a.ul{display:none}}'

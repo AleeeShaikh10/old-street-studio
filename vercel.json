@@ -1,4 +1,6 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/(aurelle|stillwater|verdant|halo-iv|lumen|float-house|willow|peak-cryo)/(.*)",
