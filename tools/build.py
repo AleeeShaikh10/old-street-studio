@@ -8,7 +8,7 @@ header = (root/'tools/partials/header.html').read_text().strip()
 footer = (root/'tools/partials/footer.html').read_text().strip()
 # page -> nav link that carries aria-current
 active = {'services':'services.html','design':'services.html','booking':'services.html','words':'services.html',
-          'search':'services.html','care':'services.html','work':'work.html','process':'process.html',
+          'search':'services.html','medspa-website-design':'services.html','iv-lounge-website-design':'services.html','pilates-studio-website-design':'services.html','wellness-studio-website-design':'services.html','care':'services.html','work':'work.html','process':'process.html',
           'pricing':'pricing.html','team':'team.html','faq':'faq.html'}
 HDR = re.compile(r'<!--HEADER-->.*?<!--/HEADER-->|<nav class="nav".*?</nav>(?:\s*<script>\(function\(\)\{var n=document\.querySelector\(\'\.nav\'\).*?</script>)?', re.S)
 FTR = re.compile(r'<!--FOOTER-->.*?<!--/FOOTER-->|<footer.*?</footer>', re.S)
