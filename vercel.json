@@ -3,7 +3,7 @@
   "trailingSlash": false,
   "headers": [
     {
-      "source": "/(aurelle|stillwater|verdant|halo-iv|lumen|float-house|willow|peak-cryo|lull-skin-lab|linden-vale)/(.*)",
+      "source": "/(aurelle|stillwater|verdant|halo-iv|lumen|float-house|willow|peak-cryo|lull-skin-lab|linden-vale|tempo-pilates)/(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
