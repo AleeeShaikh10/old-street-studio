@@ -1,0 +1,6 @@
+:HL["/lull-skin-lab/_next/static/chunks/0flqhw4x410m7.css","style"]
+:HL["/lull-skin-lab/_next/static/media/host_grotesk-s.p.15va9ht5r_l-h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"microneedling","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"treatments","h":64,"c":"$Q2"}]]
+0:{"b":"5LUyUQDKkHGM25AOSNFlc","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
