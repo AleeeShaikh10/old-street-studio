@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/lull-skin-lab/_next/static/chunks/2yaii504-o344.js"
+4:"/lull-skin-lab/_next/static/chunks/44yg-l4rouzh0.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+b:"/lull-skin-lab/_next/static/chunks/0x_c7-vsdi6xz.js"
+c:I[20510,["$3","$4","$b"],"CalmScroll"]
+d:I[46047,["$3","$4","$b"],"BookForm"]
+e:I[97367,["$3","$4"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4"],"$14"]
+16:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$Lc",null,{"from":0.9}],["$","section",null,{"className":"book","aria-labelledby":"book-title","children":[["$","div",null,{"className":"book__intro","children":[["$","h1",null,{"id":"book-title","className":"page-head__title","data-split":"lines","data-intro":true,"children":"Book a consult"}],["$","p",null,{"className":"book__lede","data-reveal":"up","data-intro":true,"data-delay":"0.3","children":"Thirty minutes with Mira. $75, credited toward your first treatment. You leave with a written plan and a price beside each step."}],["$","address",null,{"className":"book__info","data-reveal":"up","data-intro":true,"data-delay":"0.4","children":["7214 E Camelback Rd, Suite 110",["$","br",null,{}],"Scottsdale",", ","Arizona"," ","85251",["$","br",null,{}],["$","a",null,{"className":"ulink","href":"tel:+14805550114","children":"(480) 555-0114"}],["$","br",null,{}],"Tuesday to Saturday, 9am to 6pm"]}]]}],["$","div",null,{"className":"book__form panel","data-reveal":"up","data-intro":true,"data-delay":"0.35","children":["$","$Ld",null,{}]}]]}]],[["$","script","script-0",{"src":"/lull-skin-lab/_next/static/chunks/0x_c7-vsdi6xz.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+1:[["children",{"s":"book","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Book a consult | Lull Skin Lab"}],["$","meta","1",{"name":"description","content":"Book a 30-minute skin consult at Lull Skin Lab in Old Town Scottsdale. $75, credited toward your first treatment. Noor replies within one business day."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://lullskinlab.example/book"}],["$","meta","4",{"property":"og:title","content":"Book a consult | Lull Skin Lab"}],["$","meta","5",{"property":"og:description","content":"Medical-grade facials, injectables and laser in Old Town Scottsdale, for people who dislike clinics. Book a consult with Dr. Mira Castellan."}],["$","meta","6",{"property":"og:site_name","content":"Lull Skin Lab"}],["$","meta","7",{"property":"og:image","content":"https://lullskinlab.example/og.png"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Book a consult | Lull Skin Lab"}],["$","meta","11",{"name":"twitter:description","content":"Medical-grade facials, injectables and laser in Old Town Scottsdale, for people who dislike clinics. Book a consult with Dr. Mira Castellan."}],["$","meta","12",{"name":"twitter:image","content":"https://lullskinlab.example/og.png"}],["$","link","13",{"rel":"icon","href":"/lull-skin-lab/icon.svg?icon.4283h8es-z7b4.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","14",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"5LUyUQDKkHGM25AOSNFlc"}
+10:null
+18:true
+9:300
+9:C
+7:"$undefined"
+17:"$undefined"
+11:"$undefined"
